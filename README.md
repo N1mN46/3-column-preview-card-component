@@ -14,7 +14,7 @@ This is a solution to the [3-column preview card component challenge on Frontend
 
 ### Links
 
-- Solution URL: [Solution](https://github.com/N1mN46/results-summary-component/blob/main/index.html)
+- Solution URL: [Solution](https://github.com/N1mN46/3-column-preview-card-component/blob/main/index.html)
 - Live Site URL: [Click](https://n1mn46.github.io/3-column-preview-card-component/)
 
 ## My process
